@@ -1,0 +1,14 @@
+# paginate
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [api-paginate](https://docs.rs/api-paginate): v?, 
+
+## Docs
+
+- [paginate site](https://paginate.wyattau.com/)
+- [Source](https://github.com/WyattAu/paginate)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
