@@ -1,10 +1,10 @@
 # paginate
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Pagination types for Rust APIs: offset-based and cursor-based pagination with OpenAPI support. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [api-paginate](https://docs.rs/api-paginate): v?, 
+- [api-paginate](https://docs.rs/api-paginate): v0.2.0, Pagination types for Rust APIs: offset-based and cursor-based pagination with OpenAPI support
 
 ## Docs
 
