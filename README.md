@@ -19,6 +19,22 @@ Pagination types for Rust APIs; offset-based and cursor-based pagination with Op
 - **Serde support**; optional serialization via the `serde_impl` feature (enabled by default)
 - **No `unsafe`**; the crate uses `#![forbid(unsafe_code)]`
 
+## Installation
+
+```bash
+cargo add api-paginate
+```
+
+Optional features:
+
+```bash
+# OpenAPI derives (utoipa)
+cargo add api-paginate --features openapi
+
+# Disable serde (enabled by default)
+cargo add api-paginate --no-default-features --features openapi
+```
+
 ## Usage
 
 ### Offset-based pagination
